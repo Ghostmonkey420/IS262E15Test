@@ -1,25 +1,26 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Xeno\\Dev\\Ing\\IS262E15\\src\\Web\\WebApp262E15.csproj": {}
+    "/home/ghost-monkey/Net/IS262E15/src/Web/WebApp262E15.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Xeno\\Dev\\Ing\\IS262E15\\src\\Application\\Application262E15.csproj": {
+    "/home/ghost-monkey/Net/IS262E15/src/Application/Application262E15.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Xeno\\Dev\\Ing\\IS262E15\\src\\Application\\Application262E15.csproj",
+        "projectUniqueName": "/home/ghost-monkey/Net/IS262E15/src/Application/Application262E15.csproj",
         "projectName": "Application262E15",
-        "projectPath": "C:\\Users\\Xeno\\Dev\\Ing\\IS262E15\\src\\Application\\Application262E15.csproj",
-        "packagesPath": "C:\\Users\\Xeno\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Xeno\\Dev\\Ing\\IS262E15\\src\\Application\\obj\\",
+        "projectPath": "/home/ghost-monkey/Net/IS262E15/src/Application/Application262E15.csproj",
+        "packagesPath": "/home/ghost-monkey/.nuget/packages/",
+        "outputPath": "/home/ghost-monkey/Net/IS262E15/src/Application/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Xeno\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/home/ghost-monkey/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "/usr/lib/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -59,7 +60,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.105/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -337,30 +338,31 @@
         }
       }
     },
-    "C:\\Users\\Xeno\\Dev\\Ing\\IS262E15\\src\\Web\\WebApp262E15.csproj": {
+    "/home/ghost-monkey/Net/IS262E15/src/Web/WebApp262E15.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Xeno\\Dev\\Ing\\IS262E15\\src\\Web\\WebApp262E15.csproj",
+        "projectUniqueName": "/home/ghost-monkey/Net/IS262E15/src/Web/WebApp262E15.csproj",
         "projectName": "WebApp262E15",
-        "projectPath": "C:\\Users\\Xeno\\Dev\\Ing\\IS262E15\\src\\Web\\WebApp262E15.csproj",
-        "packagesPath": "C:\\Users\\Xeno\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Xeno\\Dev\\Ing\\IS262E15\\src\\Web\\obj\\",
+        "projectPath": "/home/ghost-monkey/Net/IS262E15/src/Web/WebApp262E15.csproj",
+        "packagesPath": "/home/ghost-monkey/.nuget/packages/",
+        "outputPath": "/home/ghost-monkey/Net/IS262E15/src/Web/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Xeno\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/home/ghost-monkey/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "/usr/lib/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Xeno\\Dev\\Ing\\IS262E15\\src\\Application\\Application262E15.csproj": {
-                "projectPath": "C:\\Users\\Xeno\\Dev\\Ing\\IS262E15\\src\\Application\\Application262E15.csproj"
+              "/home/ghost-monkey/Net/IS262E15/src/Application/Application262E15.csproj": {
+                "projectPath": "/home/ghost-monkey/Net/IS262E15/src/Application/Application262E15.csproj"
               }
             }
           }
@@ -399,7 +401,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.105/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
